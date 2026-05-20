@@ -1,0 +1,14 @@
+.myenv
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.git/
+.gitignore
+instance/*.db
+*.sqlite
+*.sqlite3
+.env
+Dockerfile
